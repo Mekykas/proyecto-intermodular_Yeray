@@ -1,0 +1,19 @@
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variables de entorno y contraseñas
+.env
+
+# Copias de seguridad (no subir los backups en sí)
+database/backups/*.sql
+database/backups/*.zip
+database/backups/*.bak
+
+# Dependencias y compilados
+node_modules/
+target/
+build/
+*.log
